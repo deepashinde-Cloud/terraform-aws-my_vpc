@@ -1,4 +1,4 @@
-## Terraform AWS VPC Infrastructure
+# Terraform AWS VPC Infrastructure
 
 Infrastructure-as-Code project that provisions a complete AWS networking environment and a web server using Terraform.
 

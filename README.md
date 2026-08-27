@@ -142,12 +142,12 @@ terraform destroy
 
 ## Project Screenshots
 
-### Terraform Apply
+### 1. Terraform Apply
 
 <img width="949" height="463" alt="Screenshot 2026-08-26 014100" src="https://github.com/user-attachments/assets/8f75c431-bb23-4ac1-bd9e-e403f5c46c43" />
 
 
-### AWS Infrastructure
+### 2. AWS Infrastructure
 <img width="949" height="463" alt="Screenshot 2026-08-25 033528" src="https://github.com/user-attachments/assets/13237f8d-e68f-4d4b-af83-ee7586711215" >
 <img width="949" height="463" alt="Screenshot 2026-08-25 033550" src="https://github.com/user-attachments/assets/a0cb5e1a-5729-4243-93f6-42ceb5285053" />
 <img width="949" height="463" alt="Screenshot 2026-08-25 033643" src="https://github.com/user-attachments/assets/3adb0501-24d4-4210-b99d-c23ed20b4af6" />
@@ -158,12 +158,7 @@ terraform destroy
 
 
 
-
-
-
-
-
-### Deployed Web Server
+### 3. Deployed Web Server
 
 <img width="953" height="550" alt="Screenshot 2026-08-26 014333" src="https://github.com/user-attachments/assets/42032a8c-c0fb-4bc3-b30a-a5239c647ccd" />
 

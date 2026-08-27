@@ -6,4 +6,3 @@ crash.*.log
 *.tfvars
 
 *.tfvars.json
-*.tfvars.json
